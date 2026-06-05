@@ -1,0 +1,11 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions==1.24.0
+.azureignore
+.gitignore
+function_app.py
+host.json
+local.settings.json
+requirements.txt
